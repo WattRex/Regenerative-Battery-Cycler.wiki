@@ -1,5 +1,3 @@
-# SYSTEM REQUIREMENTS
-
 | Document  Info         |                                                              |
 | ---------------------- | ------------------------------------------------------------ |
 | Internal  project name | EPC - Electronic Power Converter for battery cycling         |
