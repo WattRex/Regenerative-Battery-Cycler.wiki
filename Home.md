@@ -21,7 +21,7 @@ TowerPower stands out as a bidirectional system, capable of both charging and di
 
 TowerPower operates based on a DC-DC synchronous buck power converter, enabling energy transfer from a higher voltage input source to a lower voltage output where the device under test (DUT), such as a cell, is connected. The use of a buck converter allows control on the low voltage side while lacking control on the high voltage side, as seen in buck-boost converters. Moreover, the synchronous architecture of the converter enables bidirectional current flow, facilitating both charging and discharging processes.
 
-To simplify the electronics and eliminate the need for energy transfer to the grid, the system uses an energy accumulator on the high voltage side. This can be achieved using a 12 V car battery or a stack of lithium cells with a voltage exceeding 5.5V. In our lab, a 6V high-capacity deep cycle gel Pb battery is used, allowing multiple cyclers to be connected in parallel.
+To simplify the electronics and eliminate the need for energy transfer to the grid, the system uses an energy accumulator on the high voltage side. This can be achieved using a 12 V car battery or a stack of lithium cells with a voltage exceeding 5.5 V. In our lab, a 6 V high-capacity deep cycle gel Pb battery is used, allowing multiple cyclers to be connected in parallel.
 
 The control of TowerPower is accomplished through a CAN bus interface, providing seamless communication between the cycler and the external controller. Additionally, a dedicated control software has been developed and released, enabling users to command test cycles and gather results effectively. [Repo here!](https://github.com/WattRex/Battery-Cyclers-Controler)
 
