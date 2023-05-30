@@ -1,6 +1,6 @@
 <div style="display: flex; align-items: center;">
   <img src="https://avatars.githubusercontent.com/u/131867390?s=200&v=4" alt="WattRex Logo" style="float: left; margin-right: 10px;">
-    <h1>TowerPower, a regenerative battery cycler by WattRex Energy </h1>
+    <h1>TowerPower, a regenerative battery cycler</h1>
 </div>
 
 ## The project
